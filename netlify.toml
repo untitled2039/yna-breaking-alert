@@ -1,0 +1,7 @@
+# 정적 사이트는 안내 페이지 하나뿐이고, 실제 기능은 netlify/functions 의 예약 함수가 담당
+[build]
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

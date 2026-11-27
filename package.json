@@ -1,0 +1,14 @@
+{
+  "name": "yna-breaking-alert",
+  "version": "1.0.0",
+  "private": true,
+  "description": "연합뉴스 속보를 1분 안에 디스코드·휴대폰 알림으로 보내는 Netlify 예약 함수",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test test/core.test.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.0.0"
+  }
+}
