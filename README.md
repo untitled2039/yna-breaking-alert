@@ -66,9 +66,7 @@ flowchart TD
 
 ## 실행 화면
 
-```
-
-```
+<img width="1080" height="1712" alt="Screenshot_20261127_222017_Discord" src="https://github.com/user-attachments/assets/c640ba86-79b7-4955-b1eb-2edcb0681767" />
 
 ## 파일 구성
 ```
