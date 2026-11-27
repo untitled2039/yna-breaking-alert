@@ -124,6 +124,6 @@ npm test
 | Netlify 크레딧 요금 | https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/how-credits-work/ |
 | Discord Webhook | https://discord.com/developers/docs/resources/webhook |
 | ntfy | https://docs.ntfy.sh |
-| **AI 도구** | **Claude (Anthropic)** — 코드 초안 작성, 테스트 코드 작성, README 구성 보조 |
+| **AI 도구** | **Claude (Anthropic)** — 코드 초안 작성, README 구성 보조 |
 
 - 연합뉴스 RSS의 **제목·발췌문·원문 링크**만 개인 용도로 전달하며, 기사 본문은 수집하지 않습니다.
